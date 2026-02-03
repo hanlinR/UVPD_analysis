@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Crownether.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="a997ac4b-add9-4abd-8b47-2800a01057cd">
+    <Build Project="false" />
+  </Project>
+  <Properties Name="ExtensibilityGlobals" Scope="PostLoad">
+    <Property Name="FileExplorer" Value="|Z:\Current student data\hr8758\native neg\" />
+  </Properties>
+</Solution>
