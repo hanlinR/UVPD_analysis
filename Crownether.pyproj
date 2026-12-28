@@ -26,7 +26,6 @@
     <Compile Include="CE_compare_iontype.py" />
     <Compile Include="Charge Site Analysis IsoDec.py" />
     <Compile Include="charge_compare.py" />
-    <Compile Include="cycfrag_core.py" />
     <Compile Include="MSfigure.py" />
     <Compile Include="MSTAFI_figure.py" />
     <Compile Include="TIMS_CIU.py" />
