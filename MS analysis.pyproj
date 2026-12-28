@@ -12,7 +12,7 @@
     <WorkingDirectory>.</WorkingDirectory>
     <OutputPath>.</OutputPath>
     <Name>MS analysis</Name>
-    <RootNamespace>Crownether</RootNamespace>
+    <RootNamespace>MS_analysis</RootNamespace>
     <InterpreterId>MSBuild|rawenv|$(MSBuildProjectFullPath)</InterpreterId>
     <SuppressPackageInstallationPrompt>True</SuppressPackageInstallationPrompt>
     <SuppressEnvironmentCreationPrompt>True</SuppressEnvironmentCreationPrompt>
@@ -27,6 +27,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="apo-holo_combine.py" />
+    <Compile Include="Charge Site Analysis IsoDec.py" />
     <Compile Include="charge_compare.py" />
     <Compile Include="MSfigure.py" />
     <Compile Include="MSTAFI_figure.py" />
@@ -37,13 +38,6 @@
     <Compile Include="seq.py" />
     <Compile Include="CE_compare_iontype.py" />
     <Compile Include="tsv-csv.py" />
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include=".github\copilot-instructions.md" />
-    <Content Include="requirements.txt" />
-  </ItemGroup>
-  <ItemGroup>
-    <Folder Include=".github\" />
   </ItemGroup>
   <ItemGroup>
     <Interpreter Include="..\pyRawDataReader-master\rawenv\">
